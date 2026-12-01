@@ -2,3 +2,6 @@
 
 
 Add new feature: Does a cool thing. 
+
+
+![A cute dog](dog.png)
